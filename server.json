@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.hangarmobile/hangar",
+  "title": "Hangar",
+  "description": "Read-only MCP server for Hangar: inspect daily Android app checks on real phones, reports, screenshots, usage and pre-release checks.",
+  "websiteUrl": "https://hangarmobile.com/en/agents",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dashboard.hangarmobile.com/mcp"
+    }
+  ]
+}
